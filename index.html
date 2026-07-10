@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Responsive Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Responsive Image Gallery</h1>
+
+<div class="buttons">
+
+<button data-filter="all">All</button>
+
+<button data-filter="nature">Nature</button>
+
+<button data-filter="city">City</button>
+
+<button data-filter="animals">Animals</button>
+
+</div>
+
+<div class="gallery">
+
+<div class="image nature">
+<img src="image/f1.jpeg" alt="Nature Image 1">
+</div>
+
+<div class="image nature">
+<img src="image/f2.jpeg" alt="Nature Image 2">
+</div>
+
+<div class="image nature">
+<img src="image/f3.jpeg" alt="Nature Image 3">
+</div>
+
+<div class="image city">
+<img src="image/l4.jpeg" alt="City Image 1">
+</div>
+
+<div class="image city">
+<img src="image/l5.jpeg" alt="City Image 2">
+</div>
+
+<div class="image city">
+<img src="image/l6.jpeg" alt="City Image 3">
+</div>
+
+<div class="image animals">
+<img src="image/f1.jpeg" alt="Animal Image 1">
+</div>
+
+<div class="image animals">
+<img src="image/f2.jpeg" alt="Animal Image 2">
+</div>
+
+<div class="image animals">
+<img src="image/f3.jpeg" alt="Animal Image 3">
+</div>
+
+</div>
+
+<div id="lightbox">
+
+<span id="close">×</span>
+
+<div id="counter"></div>
+
+<button id="prev">&#10094;</button>
+
+<img id="lightbox-img" src="" alt="Large Image">
+
+<button id="next">&#10095;</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

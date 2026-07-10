@@ -1,0 +1,295 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+
+/* Heading */
+
+h1{
+    text-align:center;
+    color:#333;
+    margin-bottom:25px;
+}
+
+
+/* Filter Buttons */
+
+.buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+
+}
+
+
+.buttons button{
+
+    padding:10px 20px;
+    border:none;
+    background:#007BFF;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+
+.buttons button:hover{
+
+    background:#0056b3;
+    transform:scale(1.05);
+
+}
+
+
+/* Gallery */
+
+.gallery{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+
+}
+
+
+
+.image{
+
+    overflow:hidden;
+    border-radius:10px;
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.4s;
+
+}
+
+
+
+.image img{
+
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    display:block;
+    transition:0.4s;
+
+}
+
+
+
+.image img:hover{
+
+    transform:scale(1.1);
+    filter:brightness(80%);
+
+}
+
+
+/* Filter Hide */
+
+.hide{
+
+    display:none;
+
+}
+
+
+
+/* Lightbox */
+
+#lightbox{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.9);
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:1000;
+
+}
+
+
+/* Lightbox Image */
+
+#lightbox-img{
+
+    max-width:80%;
+    max-height:80%;
+
+    border-radius:10px;
+
+    animation:zoom 0.4s;
+
+}
+
+
+
+/* Zoom Animation */
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(0.5);
+
+    }
+
+
+    to{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+/* Close Button */
+
+#close{
+
+    position:absolute;
+
+    top:20px;
+
+    right:40px;
+
+    font-size:40px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+
+
+/* Image Counter */
+
+#counter{
+
+    position:absolute;
+
+    top:30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:white;
+
+    font-size:20px;
+
+}
+
+
+
+/* Navigation Buttons */
+
+
+#prev,
+#next{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    font-size:45px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+#prev{
+
+    left:30px;
+
+}
+
+
+
+#next{
+
+    right:30px;
+
+}
+
+
+
+#prev:hover,
+#next:hover{
+
+    transform:translateY(-50%) scale(1.3);
+
+}
+
+
+
+/* Responsive Design */
+
+
+@media(max-width:768px){
+
+    .gallery{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+
+@media(max-width:500px){
+
+    .gallery{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    #lightbox-img{
+
+        max-width:95%;
+
+    }
+
+}
